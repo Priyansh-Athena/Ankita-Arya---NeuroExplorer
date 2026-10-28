@@ -1,0 +1,80 @@
+NEUROEXPLORER - CONTENT AND MODEL SOURCES
+Content checked 28 October 2026. Clinical review pending.
+All explanations are newly authored summaries and teaching illustrations.
+No source endorses this application or its added animations.
+
+REFERENCE ANATOMY
+HuBMAP HRA brain-female v1.3, based on Allen brain atlas / Visible Human.
+https://3d.nih.gov/entries/3DPX-020959
+https://purl.humanatlas.io/ref-organ/brain-female/v1.3
+CC BY 4.0. Full local credits: SourceAssets/HRA/ATTRIBUTION.txt.
+
+PARKINSON'S
+https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease
+https://www.nhs.uk/conditions/parkinsons-disease/treatment/
+Atlas structures: substantia nigra, putamen, caudate.
+Added curves are illustrative, not tractography. Markers are not measured
+molecular concentrations. Synapse geometry and timing are schematic.
+
+ALZHEIMER'S
+https://health.nih.gov/health-topics-a-z/alzheimers-disease
+https://www.nih.gov/news-events/nih-research-matters/alzheimers-proteins-blood-linked-midlife-cognition
+https://www.nhs.uk/conditions/alzheimers-disease/causes/
+https://www.nia.nih.gov/about/budget/alzheimers-disease-and-neuroscience-aging-3
+https://pubmed.ncbi.nlm.nih.gov/17190808/
+Available atlas landmarks are parahippocampal surfaces, not a separately
+segmented hippocampus. Amyloid is illustrated outside and tau inside an
+open neuron cutaway. The unchanged atlas is not a disease-specific scan.
+Teal cargo markers illustrate transport. Their paths, timing, and stalling
+are arbitrary teaching choices, not a fitted molecular-kinetic model.
+
+ALS
+https://www.ninds.nih.gov/current-research/focus-disorders/focus-amyotrophic-lateral-sclerosis
+https://www.ninds.nih.gov/sites/default/files/2025-05/NINDS_ALS_Booklet_Digital-508c.pdf
+Atlas landmark: precentral gyrus. The cord context, neurons, muscle fibers,
+and reduced-input animation are original, not quantitative physiology.
+
+HUNTINGTON'S
+https://rarediseases.info.nih.gov/diseases/6677/huntington-disease
+https://www.ncbi.nlm.nih.gov/books/NBK1305/
+Atlas landmarks: caudate and putamen. HTT repeat shapes are symbolic and
+not diagnostic counts. Inheritance draws assume one expanded parental copy.
+
+SCHIZOPHRENIA
+https://www.nimh.nih.gov/health/publications/schizophrenia
+https://health.nih.gov/health-topics-a-z/schizophrenia
+The desk task is fictional, not a hallucination simulator. Symptom domains
+are explained without claiming a single neurotransmitter or region cause.
+
+DEPRESSION
+https://www.nimh.nih.gov/health/publications/depression
+https://health.nih.gov/health-topics-a-z/depression
+Task objects explain example daily demands, not neurotransmitter levels.
+Practical support is not presented as a replacement for professional care.
+
+GENERALIZED ANXIETY DISORDER
+https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad
+https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/
+https://www.nice.org.uk/guidance/cg113/chapter/Recommendations
+The cycle is conceptual; no autonomic vital sign or exposure dose is modeled.
+The lesson focuses on GAD, not all anxiety disorders simultaneously.
+
+BIPOLAR DISORDER
+https://www.nimh.nih.gov/health/publications/bipolar-disorder
+The timeline shows selected illustrative states, not a mandatory order,
+measured mood scale, fixed duration, or predicted response to support.
+Mania and hypomania are distinguished in the explanation; the overview
+marker groups elevated states for visual comparison, not diagnosis.
+
+DISSOCIATIVE IDENTITY DISORDER
+https://www.nhs.uk/mental-health/conditions/dissociative-disorders/
+Fictional everyday-event cards explain discontinuity in recall. They are
+not recovered memories or a diagnostic test. No identity switching is
+provoked, and no identities are depicted as separate people inside a brain.
+
+REVIEW PRIORITIES
+Check anatomical landmark labels and educational simplifications.
+Review all psychiatric scenarios for clarity and stigma before release.
+Check questions against their explanations; each lesson has three.
+Confirm any treatment statements remain appropriate for the release date.
+Keep measured anatomy distinct from original conceptual illustrations.

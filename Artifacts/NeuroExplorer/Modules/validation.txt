@@ -1,0 +1,12 @@
+Nine-lesson runtime validation
+0: Parkinson's disease — passed
+1: Alzheimer's disease — passed
+2: Amyotrophic lateral sclerosis — passed
+3: Huntington's disease — passed
+4: Schizophrenia — passed
+5: Depression — passed
+6: Generalized anxiety disorder — passed
+7: Bipolar disorder — passed
+8: Dissociative identity disorder — passed
+Runtime errors observed: 0
+Completed: all nine modules, region views, mechanism views, source links, and quiz data checked.

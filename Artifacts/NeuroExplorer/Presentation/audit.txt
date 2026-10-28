@@ -1,0 +1,4 @@
+Label, source geometry, theme, view-switching and rotation audit
+FAILED: System.InvalidOperationException: Missing real surface anchor: Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus_L
+  at NeuroExplorer.Editor.PresentationValidation.AuditSource (NeuroExplorer.NeuroExplorer app) [0x001a5] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Editor\PresentationValidation.cs:109 
+  at NeuroExplorer.Editor.PresentationValidation.Tick () [0x002c4] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Editor\PresentationValidation.cs:64 

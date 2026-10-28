@@ -1,0 +1,39 @@
+HUMAN REFERENCE ATLAS BRAIN - THIRD-PARTY ASSET NOTICE
+
+Resource: HuBMAP Human Reference Atlas, Brain-female v1.3
+Original GLB:
+https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.3/assets/3d-vh-f-allen-brain.glb
+Structure crosswalk:
+https://cdn.humanatlas.io/digital-objects/ref-organ/brain-female/v1.3/assets/crosswalk.csv
+Model description and licensing:
+https://3d.nih.gov/entries/3DPX-020959
+https://purl.humanatlas.io/ref-organ/brain-female/v1.3
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Underlying atlas credit:
+Song-Lin Ding, Joshua J. Royall, Susan M. Sunkin, Benjamin A.C. Facer,
+Phil Lesnar, Amy Bernard, Lydia Ng, Ed S. Lein (2020).
+"Allen Human Reference Atlas - 3D, 2020," RRID:SCR_017764, version 1.0.0.
+Copyright 2019 Allen Institute for Brain Science.
+
+HRA model incorporates Allen brain reference atlas data and Visible Human
+body fitting. The 141 anatomical structures were mirrored to form a whole
+brain and resized to fit the Visible Human reference bodies.
+See NIH 3D entry for its full bibliography and HRA attribution details.
+
+Downloaded 28 October 2026.
+Local adaptations: original surface detail restored (653,212 faces), original
+structure positions preserved, global recentering and uniform rescaling,
+conversion to FBX, smooth shading, real surface-vertex callout anchors,
+and replacement surface colors. Geometry is not subdivided or anatomically reshaped.
+Conversion script: Tools/prepare_brain.py.
+Original downloaded GLB and crosswalk remain in this directory.
+Imported model: Assets/NeuroExplorer/Resources/Anatomy/HraBrain.fbx.
+
+Educational overlays (curved pathway lines and animated signal markers)
+are original additions, not data supplied by or endorsed by the atlas.
+Anatomy is reference anatomy, not a patient-specific medical model.
+No endorsement by the Allen Institute, HuBMAP, or NIH is implied.
+

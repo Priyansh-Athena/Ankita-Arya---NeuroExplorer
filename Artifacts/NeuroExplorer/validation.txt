@@ -1,0 +1,6 @@
+Atlas mesh colliders: 283
+Shader supported: True
+Camera enabled: True
+Camera rect: (x:0.15, y:0.29, width:0.60, height:0.40)
+UI bounds: (x:0.00, y:0.00, width:1600.00, height:900.00)
+Completed: all four view modes rendered and captured.

@@ -1,0 +1,1138 @@
+{
+  "source": "HRA brain-female v1.3",
+  "faces": 653212,
+  "meshes": [
+    {
+      "id": "VH_F_optic_chiasm",
+      "anchor": "Anchor_0"
+    },
+    {
+      "id": "Allen_olfactory_bulb_L",
+      "anchor": "Anchor_1"
+    },
+    {
+      "id": "Allen_anterior_olfactory_nucleus_L",
+      "anchor": "Anchor_2"
+    },
+    {
+      "id": "Allen_piriform_region_L",
+      "anchor": "Anchor_3"
+    },
+    {
+      "id": "Allen_frontal_agranular_insular_cortex_area_Fl_L",
+      "anchor": "Anchor_4"
+    },
+    {
+      "id": "Allen_temporal_agranular_insular_cortex_area_Tl_L",
+      "anchor": "Anchor_5"
+    },
+    {
+      "id": "Allen_head_of_caudate_L",
+      "anchor": "Anchor_6"
+    },
+    {
+      "id": "Allen_body_of_caudate_L",
+      "anchor": "Anchor_7"
+    },
+    {
+      "id": "Allen_tail_of_caudate_L",
+      "anchor": "Anchor_8"
+    },
+    {
+      "id": "Allen_putamen_L",
+      "anchor": "Anchor_9"
+    },
+    {
+      "id": "Allen_nucleus_accumbens_L",
+      "anchor": "Anchor_10"
+    },
+    {
+      "id": "Allen_external_segment_of_globus_pallidus_L",
+      "anchor": "Anchor_11"
+    },
+    {
+      "id": "Allen_internal_segment_of_globus_pallidus_L",
+      "anchor": "Anchor_12"
+    },
+    {
+      "id": "Allen_claustrum_L",
+      "anchor": "Anchor_13"
+    },
+    {
+      "id": "Allen_basal_forebrain_L",
+      "anchor": "Anchor_14"
+    },
+    {
+      "id": "Allen_septal_nuclei_L",
+      "anchor": "Anchor_15"
+    },
+    {
+      "id": "Allen_amygdaloid_complex_L",
+      "anchor": "Anchor_16"
+    },
+    {
+      "id": "Allen_anterior_amygdaloid_area_L",
+      "anchor": "Anchor_17"
+    },
+    {
+      "id": "Allen_central_nuclear_group_L",
+      "anchor": "Anchor_18"
+    },
+    {
+      "id": "Allen_lateral_nucleus_L",
+      "anchor": "Anchor_19"
+    },
+    {
+      "id": "Allen_basolateral_nucleus_basal_nucleus_L",
+      "anchor": "Anchor_20"
+    },
+    {
+      "id": "Allen_basomedial_nucleus_accessory_basal_nucleus_L",
+      "anchor": "Anchor_21"
+    },
+    {
+      "id": "Allen_anterior_cortical_nucleus_L",
+      "anchor": "Anchor_22"
+    },
+    {
+      "id": "Allen_posterior_cortical_nucleus_L",
+      "anchor": "Anchor_23"
+    },
+    {
+      "id": "Allen_medial_nucleus_L",
+      "anchor": "Anchor_24"
+    },
+    {
+      "id": "Allen_amygdalohippocampal_area_L",
+      "anchor": "Anchor_25"
+    },
+    {
+      "id": "Allen_bed_nucleus_of_stria_terminalis_L",
+      "anchor": "Anchor_26"
+    },
+    {
+      "id": "Allen_thalamus_L",
+      "anchor": "Anchor_27"
+    },
+    {
+      "id": "Allen_anterior_nuclear_complex_of_thalamus_L",
+      "anchor": "Anchor_28"
+    },
+    {
+      "id": "Allen_lateral_dorsal_nucleus_of_thalamus_L",
+      "anchor": "Anchor_29"
+    },
+    {
+      "id": "Allen_mediodorsal_nucleus_of_thalamus_L",
+      "anchor": "Anchor_30"
+    },
+    {
+      "id": "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus_L",
+      "anchor": "Anchor_31"
+    },
+    {
+      "id": "Allen_lateral_posterior_nucleus_of_thalamus_L",
+      "anchor": "Anchor_32"
+    },
+    {
+      "id": "Allen_pulvinar_of_thalamus_L",
+      "anchor": "Anchor_33"
+    },
+    {
+      "id": "Allen_ventral_anterior_nucleus_of_thalamus_L",
+      "anchor": "Anchor_34"
+    },
+    {
+      "id": "Allen_ventral_lateral_nucleus_of_thalamus_L",
+      "anchor": "Anchor_35"
+    },
+    {
+      "id": "Allen_ventral_posterior_lateral_nucleus_L",
+      "anchor": "Anchor_36"
+    },
+    {
+      "id": "Allen_ventral_posterior_medial_nucleus_L",
+      "anchor": "Anchor_37"
+    },
+    {
+      "id": "Allen_dorsal_lateral_geniculate_nucleus_L",
+      "anchor": "Anchor_38"
+    },
+    {
+      "id": "Allen_medial_geniculate_nuclei_L",
+      "anchor": "Anchor_39"
+    },
+    {
+      "id": "Allen_centromedian_nucleus_of_thalamus_L",
+      "anchor": "Anchor_40"
+    },
+    {
+      "id": "Allen_parafascicular_nucleus_of_thalamus_L",
+      "anchor": "Anchor_41"
+    },
+    {
+      "id": "Allen_habenular_nuclei_L",
+      "anchor": "Anchor_42"
+    },
+    {
+      "id": "Allen_pineal_body_L",
+      "anchor": "Anchor_43"
+    },
+    {
+      "id": "Allen_zona_incerta_L",
+      "anchor": "Anchor_44"
+    },
+    {
+      "id": "Allen_supraoptic_region_of_HTH_L",
+      "anchor": "Anchor_45"
+    },
+    {
+      "id": "Allen_preoptic_region_of_HTH_L",
+      "anchor": "Anchor_46"
+    },
+    {
+      "id": "Allen_tuberal_region_of_HTH_L",
+      "anchor": "Anchor_47"
+    },
+    {
+      "id": "Allen_white_matter_of_forebrain_L",
+      "anchor": "Anchor_48"
+    },
+    {
+      "id": "Allen_anterior_commissure_L",
+      "anchor": "Anchor_49"
+    },
+    {
+      "id": "Allen_corpus_callosum_L",
+      "anchor": "Anchor_50"
+    },
+    {
+      "id": "Allen_fornix_L",
+      "anchor": "Anchor_51"
+    },
+    {
+      "id": "Allen_mammillothalamic_tract_L",
+      "anchor": "Anchor_52"
+    },
+    {
+      "id": "Allen_optic_tract_L",
+      "anchor": "Anchor_53"
+    },
+    {
+      "id": "Allen_anterior_horn_of_lateral_ventricle_L",
+      "anchor": "Anchor_54"
+    },
+    {
+      "id": "Allen_body_of_lateral_ventricle_L",
+      "anchor": "Anchor_55"
+    },
+    {
+      "id": "Allen_posterior_horn_of_lateral_ventricle_L",
+      "anchor": "Anchor_56"
+    },
+    {
+      "id": "Allen_inferior_horn_of_lateral_ventricle_L",
+      "anchor": "Anchor_57"
+    },
+    {
+      "id": "Allen_third_ventricle_L",
+      "anchor": "Anchor_58"
+    },
+    {
+      "id": "Allen_cerebellar_vermis_L",
+      "anchor": "Anchor_59"
+    },
+    {
+      "id": "Allen_cerebellar_deep_nuclei_L",
+      "anchor": "Anchor_60"
+    },
+    {
+      "id": "Allen_white_matter_of_hindbrain_L",
+      "anchor": "Anchor_61"
+    },
+    {
+      "id": "Allen_olfactory_tract_L",
+      "anchor": "Anchor_62"
+    },
+    {
+      "id": "Allen_precentral_gyrus_L",
+      "anchor": "Anchor_63"
+    },
+    {
+      "id": "Allen_superior_frontal_gyrus_L",
+      "anchor": "Anchor_64"
+    },
+    {
+      "id": "Allen_middle_frontal_gyrus_L",
+      "anchor": "Anchor_65"
+    },
+    {
+      "id": "Allen_inferior_frontal_gyrus_triangular_part_L",
+      "anchor": "Anchor_66"
+    },
+    {
+      "id": "Allen_inferior_frontal_gyrus_opercular_part_L",
+      "anchor": "Anchor_67"
+    },
+    {
+      "id": "Allen_gyrus_rectus_straight_gyrus_L",
+      "anchor": "Anchor_68"
+    },
+    {
+      "id": "Allen_medial_orbital_gyrus_L",
+      "anchor": "Anchor_69"
+    },
+    {
+      "id": "Allen_anterior_intermediate_orbital_gyrus_L",
+      "anchor": "Anchor_70"
+    },
+    {
+      "id": "Allen_posterior_intermediate_orbital_gyrus_L",
+      "anchor": "Anchor_71"
+    },
+    {
+      "id": "Allen_lateral_orbital_gyrus_L",
+      "anchor": "Anchor_72"
+    },
+    {
+      "id": "Allen_paracentral_lobule_rostral_part_L",
+      "anchor": "Anchor_73"
+    },
+    {
+      "id": "Allen_frontal_operculum_L",
+      "anchor": "Anchor_74"
+    },
+    {
+      "id": "Allen_postcentral_gyrus_L",
+      "anchor": "Anchor_75"
+    },
+    {
+      "id": "Allen_supraparietal_lobule_L",
+      "anchor": "Anchor_76"
+    },
+    {
+      "id": "Allen_supramarginal_gyrus_L",
+      "anchor": "Anchor_77"
+    },
+    {
+      "id": "Allen_angular_gyrus_L",
+      "anchor": "Anchor_78"
+    },
+    {
+      "id": "Allen_precuneus_L",
+      "anchor": "Anchor_79"
+    },
+    {
+      "id": "Allen_paracentral_lobule_caudal_part_L",
+      "anchor": "Anchor_80"
+    },
+    {
+      "id": "Allen_superior_temporal_gyrus_L",
+      "anchor": "Anchor_81"
+    },
+    {
+      "id": "Allen_middle_temporal_gyrus_L",
+      "anchor": "Anchor_82"
+    },
+    {
+      "id": "Allen_inferior_temporal_gyrus_L",
+      "anchor": "Anchor_83"
+    },
+    {
+      "id": "Allen_occipitotemporal_fusiform_gyrus_temporal_part_L",
+      "anchor": "Anchor_84"
+    },
+    {
+      "id": "Allen_transverse_temporal_gyrus_Heschls_gyrus_L",
+      "anchor": "Anchor_85"
+    },
+    {
+      "id": "Allen_planum_temporale_L",
+      "anchor": "Anchor_86"
+    },
+    {
+      "id": "Allen_temporal_pole_L",
+      "anchor": "Anchor_87"
+    },
+    {
+      "id": "Allen_planum_polare_L",
+      "anchor": "Anchor_88"
+    },
+    {
+      "id": "Allen_occipital_pole_L",
+      "anchor": "Anchor_89"
+    },
+    {
+      "id": "Allen_cuneus_L",
+      "anchor": "Anchor_90"
+    },
+    {
+      "id": "Allen_lingual_gyrus_medial_occipitotemporal_gyrus_L",
+      "anchor": "Anchor_91"
+    },
+    {
+      "id": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_L",
+      "anchor": "Anchor_92"
+    },
+    {
+      "id": "Allen_inferior_occipital_gyrus_L",
+      "anchor": "Anchor_93"
+    },
+    {
+      "id": "Allen_superior_occipital_gyrus_L",
+      "anchor": "Anchor_94"
+    },
+    {
+      "id": "Allen_cingulate_gyrus_rostral_anterior_part_L",
+      "anchor": "Anchor_95"
+    },
+    {
+      "id": "Allen_cingulate_gyrus_caudal_posterior_part_L",
+      "anchor": "Anchor_96"
+    },
+    {
+      "id": "Allen_ingulo_parahippocampal_isthmus_L",
+      "anchor": "Anchor_97"
+    },
+    {
+      "id": "Allen_subcallosal_gyrus_parolfactory_gyrus_L",
+      "anchor": "Anchor_98"
+    },
+    {
+      "id": "Allen_anterior_parahippocampal_gyrus_L",
+      "anchor": "Anchor_99"
+    },
+    {
+      "id": "Allen_posterior_parahippocampal_gyrus_L",
+      "anchor": "Anchor_100"
+    },
+    {
+      "id": "Allen_gyrus_ambiens_L",
+      "anchor": "Anchor_101"
+    },
+    {
+      "id": "Allen_head_of_hippocampus_L",
+      "anchor": "Anchor_102"
+    },
+    {
+      "id": "Allen_body_of_hippocampus_L",
+      "anchor": "Anchor_103"
+    },
+    {
+      "id": "Allen_tail_of_hippocampus_L",
+      "anchor": "Anchor_104"
+    },
+    {
+      "id": "Allen_long_insular_gyri_L",
+      "anchor": "Anchor_105"
+    },
+    {
+      "id": "Allen_short_insular_gyri_L",
+      "anchor": "Anchor_106"
+    },
+    {
+      "id": "Allen_limen_insula_L",
+      "anchor": "Anchor_107"
+    },
+    {
+      "id": "Allen_pretectal_region_L",
+      "anchor": "Anchor_108"
+    },
+    {
+      "id": "Allen_substantia_nigra_L",
+      "anchor": "Anchor_109"
+    },
+    {
+      "id": "Allen_superior_colliculus_L",
+      "anchor": "Anchor_110"
+    },
+    {
+      "id": "Allen_cerebral_peduncle_crus_cerebri_L",
+      "anchor": "Anchor_111"
+    },
+    {
+      "id": "Allen_superior_cerebellar_peduncle_brachium_conjunctivum_L",
+      "anchor": "Anchor_112"
+    },
+    {
+      "id": "Allen_cerebral_aqueduct_L",
+      "anchor": "Anchor_113"
+    },
+    {
+      "id": "Allen_paravermis_of_cerebellum_L",
+      "anchor": "Anchor_114"
+    },
+    {
+      "id": "Allen_lateral_hemisphere_of_cerebellum_L",
+      "anchor": "Anchor_115"
+    },
+    {
+      "id": "Allen_basilar_part_of_pons_L",
+      "anchor": "Anchor_116"
+    },
+    {
+      "id": "Allen_pontine_tegmentum_L",
+      "anchor": "Anchor_117"
+    },
+    {
+      "id": "Allen_pyramidal_part_of_medulla_oblongata_L",
+      "anchor": "Anchor_118"
+    },
+    {
+      "id": "Allen_tegmentum_of_medulla_oblongata_L",
+      "anchor": "Anchor_119"
+    },
+    {
+      "id": "Allen_inferior_olive_L",
+      "anchor": "Anchor_120"
+    },
+    {
+      "id": "Allen_middle_cerebellar_peduncle_L",
+      "anchor": "Anchor_121"
+    },
+    {
+      "id": "Allen_fourth_ventricle_L",
+      "anchor": "Anchor_122"
+    },
+    {
+      "id": "Allen_central_canal_of_medulla_oblongata_L",
+      "anchor": "Anchor_123"
+    },
+    {
+      "id": "Allen_midline_nuclear_complex_L",
+      "anchor": "Anchor_124"
+    },
+    {
+      "id": "Allen_lateral_olfactory_gyrus_L",
+      "anchor": "Anchor_125"
+    },
+    {
+      "id": "Allen_parietal_operculum_L",
+      "anchor": "Anchor_126"
+    },
+    {
+      "id": "Allen_optic_radiation_L",
+      "anchor": "Anchor_127"
+    },
+    {
+      "id": "Allen_posteroventral_putamen_L",
+      "anchor": "Anchor_128"
+    },
+    {
+      "id": "Allen_atrium_of_lateral_ventricle_L",
+      "anchor": "Anchor_129"
+    },
+    {
+      "id": "Allen_paracingulate_gyrus_L",
+      "anchor": "Anchor_130"
+    },
+    {
+      "id": "Allen_rostral_gyrus_L",
+      "anchor": "Anchor_131"
+    },
+    {
+      "id": "Allen_frontomarginal_gyrus_L",
+      "anchor": "Anchor_132"
+    },
+    {
+      "id": "Allen_frontal_pole_L",
+      "anchor": "Anchor_133"
+    },
+    {
+      "id": "Allen_inferior_cerebellar_peduncle_L",
+      "anchor": "Anchor_134"
+    },
+    {
+      "id": "Allen_perirhinal_gyrus_rostral_part_of_FuGt_L",
+      "anchor": "Anchor_135"
+    },
+    {
+      "id": "Allen_olfactory_bulb_R",
+      "anchor": "Anchor_136"
+    },
+    {
+      "id": "Allen_anterior_olfactory_nucleus_R",
+      "anchor": "Anchor_137"
+    },
+    {
+      "id": "Allen_piriform_region_R",
+      "anchor": "Anchor_138"
+    },
+    {
+      "id": "Allen_frontal_agranular_insular_cortex_area_Fl_R",
+      "anchor": "Anchor_139"
+    },
+    {
+      "id": "Allen_temporal_agranular_insular_cortex_area_Tl_R",
+      "anchor": "Anchor_140"
+    },
+    {
+      "id": "Allen_head_of_caudate_R",
+      "anchor": "Anchor_141"
+    },
+    {
+      "id": "Allen_body_of_caudate_R",
+      "anchor": "Anchor_142"
+    },
+    {
+      "id": "Allen_tail_of_caudate_R",
+      "anchor": "Anchor_143"
+    },
+    {
+      "id": "Allen_putamen_R",
+      "anchor": "Anchor_144"
+    },
+    {
+      "id": "Allen_nucleus_accumbens_R",
+      "anchor": "Anchor_145"
+    },
+    {
+      "id": "Allen_external_segment_of_globus_pallidus_R",
+      "anchor": "Anchor_146"
+    },
+    {
+      "id": "Allen_internal_segment_of_globus_pallidus_R",
+      "anchor": "Anchor_147"
+    },
+    {
+      "id": "Allen_claustrum_R",
+      "anchor": "Anchor_148"
+    },
+    {
+      "id": "Allen_basal_forebrain_R",
+      "anchor": "Anchor_149"
+    },
+    {
+      "id": "Allen_septal_nuclei_R",
+      "anchor": "Anchor_150"
+    },
+    {
+      "id": "Allen_amygdaloid_complex_R",
+      "anchor": "Anchor_151"
+    },
+    {
+      "id": "Allen_anterior_amygdaloid_area_R",
+      "anchor": "Anchor_152"
+    },
+    {
+      "id": "Allen_central_nuclear_group_R",
+      "anchor": "Anchor_153"
+    },
+    {
+      "id": "Allen_lateral_nucleus_R",
+      "anchor": "Anchor_154"
+    },
+    {
+      "id": "Allen_basolateral_nucleus_basal_nucleus_R",
+      "anchor": "Anchor_155"
+    },
+    {
+      "id": "Allen_basomedial_nucleus_accessory_basal_nucleus_R",
+      "anchor": "Anchor_156"
+    },
+    {
+      "id": "Allen_anterior_cortical_nucleus_R",
+      "anchor": "Anchor_157"
+    },
+    {
+      "id": "Allen_posterior_cortical_nucleus_R",
+      "anchor": "Anchor_158"
+    },
+    {
+      "id": "Allen_medial_nucleus_R",
+      "anchor": "Anchor_159"
+    },
+    {
+      "id": "Allen_amygdalohippocampal_area_R",
+      "anchor": "Anchor_160"
+    },
+    {
+      "id": "Allen_bed_nucleus_of_stria_terminalis_R",
+      "anchor": "Anchor_161"
+    },
+    {
+      "id": "Allen_thalamus_R",
+      "anchor": "Anchor_162"
+    },
+    {
+      "id": "Allen_anterior_nuclear_complex_of_thalamus_R",
+      "anchor": "Anchor_163"
+    },
+    {
+      "id": "Allen_lateral_dorsal_nucleus_of_thalamus_R",
+      "anchor": "Anchor_164"
+    },
+    {
+      "id": "Allen_mediodorsal_nucleus_of_thalamus_R",
+      "anchor": "Anchor_165"
+    },
+    {
+      "id": "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus_R",
+      "anchor": "Anchor_166"
+    },
+    {
+      "id": "Allen_lateral_posterior_nucleus_of_thalamus_R",
+      "anchor": "Anchor_167"
+    },
+    {
+      "id": "Allen_pulvinar_of_thalamus_R",
+      "anchor": "Anchor_168"
+    },
+    {
+      "id": "Allen_ventral_anterior_nucleus_of_thalamus_R",
+      "anchor": "Anchor_169"
+    },
+    {
+      "id": "Allen_ventral_lateral_nucleus_of_thalamus_R",
+      "anchor": "Anchor_170"
+    },
+    {
+      "id": "Allen_ventral_posterior_lateral_nucleus_R",
+      "anchor": "Anchor_171"
+    },
+    {
+      "id": "Allen_ventral_posterior_medial_nucleus_R",
+      "anchor": "Anchor_172"
+    },
+    {
+      "id": "Allen_dorsal_lateral_geniculate_nucleus_R",
+      "anchor": "Anchor_173"
+    },
+    {
+      "id": "Allen_medial_geniculate_nuclei_R",
+      "anchor": "Anchor_174"
+    },
+    {
+      "id": "Allen_centromedian_nucleus_of_thalamus_R",
+      "anchor": "Anchor_175"
+    },
+    {
+      "id": "Allen_parafascicular_nucleus_of_thalamus_R",
+      "anchor": "Anchor_176"
+    },
+    {
+      "id": "Allen_habenular_nuclei_R",
+      "anchor": "Anchor_177"
+    },
+    {
+      "id": "Allen_pineal_body_R",
+      "anchor": "Anchor_178"
+    },
+    {
+      "id": "Allen_zona_incerta_R",
+      "anchor": "Anchor_179"
+    },
+    {
+      "id": "Allen_supraoptic_region_of_HTH_R",
+      "anchor": "Anchor_180"
+    },
+    {
+      "id": "Allen_white_matter_of_forebrain_R",
+      "anchor": "Anchor_181"
+    },
+    {
+      "id": "Allen_anterior_commissure_R",
+      "anchor": "Anchor_182"
+    },
+    {
+      "id": "Allen_corpus_callosum_R",
+      "anchor": "Anchor_183"
+    },
+    {
+      "id": "Allen_fornix_R",
+      "anchor": "Anchor_184"
+    },
+    {
+      "id": "Allen_mammillothalamic_tract_R",
+      "anchor": "Anchor_185"
+    },
+    {
+      "id": "Allen_optic_tract_R",
+      "anchor": "Anchor_186"
+    },
+    {
+      "id": "Allen_anterior_horn_of_lateral_ventricle_R",
+      "anchor": "Anchor_187"
+    },
+    {
+      "id": "Allen_body_of_lateral_ventricle_R",
+      "anchor": "Anchor_188"
+    },
+    {
+      "id": "Allen_posterior_horn_of_lateral_ventricle_R",
+      "anchor": "Anchor_189"
+    },
+    {
+      "id": "Allen_inferior_horn_of_lateral_ventricle_R",
+      "anchor": "Anchor_190"
+    },
+    {
+      "id": "Allen_third_ventricle_R",
+      "anchor": "Anchor_191"
+    },
+    {
+      "id": "Allen_cerebellar_vermis_R",
+      "anchor": "Anchor_192"
+    },
+    {
+      "id": "Allen_cerebellar_deep_nuclei_R",
+      "anchor": "Anchor_193"
+    },
+    {
+      "id": "Allen_white_matter_of_hindbrain_R",
+      "anchor": "Anchor_194"
+    },
+    {
+      "id": "Allen_olfactory_tract_R",
+      "anchor": "Anchor_195"
+    },
+    {
+      "id": "Allen_precentral_gyrus_R",
+      "anchor": "Anchor_196"
+    },
+    {
+      "id": "Allen_superior_frontal_gyrus_R",
+      "anchor": "Anchor_197"
+    },
+    {
+      "id": "Allen_middle_frontal_gyrus_R",
+      "anchor": "Anchor_198"
+    },
+    {
+      "id": "Allen_inferior_frontal_gyrus_triangular_part_R",
+      "anchor": "Anchor_199"
+    },
+    {
+      "id": "Allen_inferior_frontal_gyrus_opercular_part_R",
+      "anchor": "Anchor_200"
+    },
+    {
+      "id": "Allen_gyrus_rectus_straight_gyrus_R",
+      "anchor": "Anchor_201"
+    },
+    {
+      "id": "Allen_medial_orbital_gyrus_R",
+      "anchor": "Anchor_202"
+    },
+    {
+      "id": "Allen_anterior_intermediate_orbital_gyrus_R",
+      "anchor": "Anchor_203"
+    },
+    {
+      "id": "Allen_posterior_intermediate_orbital_gyrus_R",
+      "anchor": "Anchor_204"
+    },
+    {
+      "id": "Allen_lateral_orbital_gyrus_R",
+      "anchor": "Anchor_205"
+    },
+    {
+      "id": "Allen_paracentral_lobule_rostral_part_R",
+      "anchor": "Anchor_206"
+    },
+    {
+      "id": "Allen_frontal_operculum_R",
+      "anchor": "Anchor_207"
+    },
+    {
+      "id": "Allen_postcentral_gyrus_R",
+      "anchor": "Anchor_208"
+    },
+    {
+      "id": "Allen_supraparietal_lobule_R",
+      "anchor": "Anchor_209"
+    },
+    {
+      "id": "Allen_supramarginal_gyrus_R",
+      "anchor": "Anchor_210"
+    },
+    {
+      "id": "Allen_angular_gyrus_R",
+      "anchor": "Anchor_211"
+    },
+    {
+      "id": "Allen_precuneus_R",
+      "anchor": "Anchor_212"
+    },
+    {
+      "id": "Allen_paracentral_lobule_caudal_part_R",
+      "anchor": "Anchor_213"
+    },
+    {
+      "id": "Allen_superior_temporal_gyrus_R",
+      "anchor": "Anchor_214"
+    },
+    {
+      "id": "Allen_middle_temporal_gyrus_R",
+      "anchor": "Anchor_215"
+    },
+    {
+      "id": "Allen_inferior_temporal_gyrus_R",
+      "anchor": "Anchor_216"
+    },
+    {
+      "id": "Allen_occipitotemporal_fusiform_gyrus_temporal_part_R",
+      "anchor": "Anchor_217"
+    },
+    {
+      "id": "Allen_transverse_temporal_gyrus_Heschls_gyrus_R",
+      "anchor": "Anchor_218"
+    },
+    {
+      "id": "Allen_planum_temporale_R",
+      "anchor": "Anchor_219"
+    },
+    {
+      "id": "Allen_temporal_pole_R",
+      "anchor": "Anchor_220"
+    },
+    {
+      "id": "Allen_planum_polare_R",
+      "anchor": "Anchor_221"
+    },
+    {
+      "id": "Allen_occipital_pole_R",
+      "anchor": "Anchor_222"
+    },
+    {
+      "id": "Allen_cuneus_R",
+      "anchor": "Anchor_223"
+    },
+    {
+      "id": "Allen_lingual_gyrus_medial_occipitotemporal_gyrus_R",
+      "anchor": "Anchor_224"
+    },
+    {
+      "id": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part_R",
+      "anchor": "Anchor_225"
+    },
+    {
+      "id": "Allen_inferior_occipital_gyrus_R",
+      "anchor": "Anchor_226"
+    },
+    {
+      "id": "Allen_superior_occipital_gyrus_R",
+      "anchor": "Anchor_227"
+    },
+    {
+      "id": "Allen_cingulate_gyrus_rostral_anterior_part_R",
+      "anchor": "Anchor_228"
+    },
+    {
+      "id": "Allen_cingulate_gyrus_caudal_posterior_part_R",
+      "anchor": "Anchor_229"
+    },
+    {
+      "id": "Allen_ingulo_parahippocampal_isthmus_R",
+      "anchor": "Anchor_230"
+    },
+    {
+      "id": "Allen_subcallosal_gyrus_parolfactory_gyrus_R",
+      "anchor": "Anchor_231"
+    },
+    {
+      "id": "Allen_anterior_parahippocampal_gyrus_R",
+      "anchor": "Anchor_232"
+    },
+    {
+      "id": "Allen_posterior_parahippocampal_gyrus_R",
+      "anchor": "Anchor_233"
+    },
+    {
+      "id": "Allen_gyrus_ambiens_R",
+      "anchor": "Anchor_234"
+    },
+    {
+      "id": "Allen_head_of_hippocampus_R",
+      "anchor": "Anchor_235"
+    },
+    {
+      "id": "Allen_body_of_hippocampus_R",
+      "anchor": "Anchor_236"
+    },
+    {
+      "id": "Allen_tail_of_hippocampus_R",
+      "anchor": "Anchor_237"
+    },
+    {
+      "id": "Allen_long_insular_gyri_R",
+      "anchor": "Anchor_238"
+    },
+    {
+      "id": "Allen_short_insular_gyri_R",
+      "anchor": "Anchor_239"
+    },
+    {
+      "id": "Allen_limen_insula_R",
+      "anchor": "Anchor_240"
+    },
+    {
+      "id": "Allen_pretectal_region_R",
+      "anchor": "Anchor_241"
+    },
+    {
+      "id": "Allen_red_nucleus_R",
+      "anchor": "Anchor_242"
+    },
+    {
+      "id": "Allen_substantia_nigra_R",
+      "anchor": "Anchor_243"
+    },
+    {
+      "id": "Allen_superior_colliculus_R",
+      "anchor": "Anchor_244"
+    },
+    {
+      "id": "Allen_inferior_colliculus_R",
+      "anchor": "Anchor_245"
+    },
+    {
+      "id": "Allen_cerebral_peduncle_crus_cerebri_R",
+      "anchor": "Anchor_246"
+    },
+    {
+      "id": "Allen_superior_cerebellar_peduncle_brachium_conjunctivum_R",
+      "anchor": "Anchor_247"
+    },
+    {
+      "id": "Allen_cerebral_aqueduct_R",
+      "anchor": "Anchor_248"
+    },
+    {
+      "id": "Allen_paravermis_of_cerebellum_R",
+      "anchor": "Anchor_249"
+    },
+    {
+      "id": "Allen_lateral_hemisphere_of_cerebellum_R",
+      "anchor": "Anchor_250"
+    },
+    {
+      "id": "Allen_basilar_part_of_pons_R",
+      "anchor": "Anchor_251"
+    },
+    {
+      "id": "Allen_pontine_tegmentum_R",
+      "anchor": "Anchor_252"
+    },
+    {
+      "id": "Allen_pyramidal_part_of_medulla_oblongata_R",
+      "anchor": "Anchor_253"
+    },
+    {
+      "id": "Allen_tegmentum_of_medulla_oblongata_R",
+      "anchor": "Anchor_254"
+    },
+    {
+      "id": "Allen_inferior_olive_R",
+      "anchor": "Anchor_255"
+    },
+    {
+      "id": "Allen_inferior_cerebellar_peduncle_R",
+      "anchor": "Anchor_256"
+    },
+    {
+      "id": "Allen_middle_cerebellar_peduncle_R",
+      "anchor": "Anchor_257"
+    },
+    {
+      "id": "Allen_fourth_ventricle_R",
+      "anchor": "Anchor_258"
+    },
+    {
+      "id": "Allen_central_canal_of_medulla_oblongata_R",
+      "anchor": "Anchor_259"
+    },
+    {
+      "id": "Allen_midline_nuclear_complex_R",
+      "anchor": "Anchor_260"
+    },
+    {
+      "id": "Allen_lateral_olfactory_gyrus_R",
+      "anchor": "Anchor_261"
+    },
+    {
+      "id": "Allen_parietal_operculum_R",
+      "anchor": "Anchor_262"
+    },
+    {
+      "id": "Allen_optic_radiation_R",
+      "anchor": "Anchor_263"
+    },
+    {
+      "id": "Allen_posteroventral_putamen_R",
+      "anchor": "Anchor_264"
+    },
+    {
+      "id": "Allen_atrium_of_lateral_ventricle_R",
+      "anchor": "Anchor_265"
+    },
+    {
+      "id": "Allen_paracingulate_gyrus_R",
+      "anchor": "Anchor_266"
+    },
+    {
+      "id": "Allen_rostral_gyrus_R",
+      "anchor": "Anchor_267"
+    },
+    {
+      "id": "Allen_frontomarginal_gyrus_R",
+      "anchor": "Anchor_268"
+    },
+    {
+      "id": "Allen_frontal_pole_R",
+      "anchor": "Anchor_269"
+    },
+    {
+      "id": "Allen_perirhinal_gyrus_rostral_part_of_FuGt_R",
+      "anchor": "Anchor_270"
+    },
+    {
+      "id": "Allen_hypothalamus_L",
+      "anchor": "Anchor_271"
+    },
+    {
+      "id": "Allen_hypothalamus_R",
+      "anchor": "Anchor_272"
+    },
+    {
+      "id": "Allen_subthalamic_nucleus_R",
+      "anchor": "Anchor_273"
+    },
+    {
+      "id": "Allen_mammillary_region_of_HTH_R",
+      "anchor": "Anchor_274"
+    },
+    {
+      "id": "Allen_midbrain_tegmentum_R",
+      "anchor": "Anchor_275"
+    },
+    {
+      "id": "Allen_tuberal_region_of_HTH_R",
+      "anchor": "Anchor_276"
+    },
+    {
+      "id": "Allen_preoptic_region_of_HTH_R",
+      "anchor": "Anchor_277"
+    },
+    {
+      "id": "Allen_midbrain_tegmentum_L",
+      "anchor": "Anchor_278"
+    },
+    {
+      "id": "Allen_red_nucleus_L",
+      "anchor": "Anchor_279"
+    },
+    {
+      "id": "Allen_inferior_colliculus_L",
+      "anchor": "Anchor_280"
+    },
+    {
+      "id": "Allen_mammillary_region_of_HTH_L",
+      "anchor": "Anchor_281"
+    },
+    {
+      "id": "Allen_subthalamic_nucleus_L",
+      "anchor": "Anchor_282"
+    }
+  ]
+}

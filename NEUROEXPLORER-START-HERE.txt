@@ -1,0 +1,75 @@
+NEUROEXPLORER - NINE INTERACTIVE EDUCATIONAL LESSONS
+Unity 6000.5.8f1 / URP / Input System / UI Toolkit
+
+START
+1. Let Unity import and compile the updated files.
+2. Open SampleScene and press Play. Use a landscape 16:9 Game view.
+3. Choose a disorder from the left sidebar.
+4. Play the guided lesson or use the four view buttons and numbered steps.
+5. Read Understanding/Biology, Daily life, Care, Quiz, and Sources.
+
+CONTROLS
+Left- or right-drag over the model to rotate. Arrow keys rotate and tilt.
+Scroll over the model to zoom. Click without dragging to select anatomy.
+Visible Left/Right/Up/Down buttons and Auto rotate provide alternatives.
+Day/Night in the header changes the entire UI and 3D background; the choice is saved.
+Labels on/off controls mesh-linked callouts. Dotted leaders indicate occluded anatomy.
+Left/right always refers to the atlas anatomy, not the camera or screen side.
+Reset restores the starting camera. Reduced motion freezes automatic motion.
+A comparison button changes the current lesson's explanatory features.
+Quiz answers are tracked independently per lesson during this Play session.
+There are three questions per lesson, with explanatory feedback (27 total).
+
+LESSONS
+Parkinson's: atlas movement structures, illustrative paths, synapse.
+Alzheimer's: medial temporal landmarks, extracellular amyloid and tau cutaway.
+ALS: precentral gyrus, upper/lower motor neuron and muscle illustration.
+Huntington's: striatal anatomy, symbolic HTT repeat, inheritance examples.
+Schizophrenia: symptom-domain explanations and a fictional planning task.
+Depression: example routine tasks, initiation/interest/concentration, support.
+Anxiety: generalized anxiety disorder and a conceptual worry-avoidance cycle.
+Bipolar: selected episode states on an uncalibrated example timeline.
+DID: fictional event cards, unavailable recall, and present-focused support.
+
+ANATOMY AND ORIGINAL ART
+The brain is the segmented HRA/Allen reference atlas, CC BY 4.0.
+283 imported meshes; 653,212 original source faces with smooth normals.
+See SourceAssets/HRA/ATTRIBUTION.txt for attribution and modification details.
+The original GLB and structure crosswalk are retained in that directory.
+The atlas does not separately name a hippocampus mesh. Alzheimer's uses
+available parahippocampal landmarks and labels that limitation explicitly.
+The other cellular, motor-unit, DNA, task, and timeline scenes are original
+conceptual 3D illustrations, not additional measured anatomical datasets.
+
+SCIENTIFIC SCOPE
+These are educational animations and interactive explanations, not validated
+physiological, diagnostic, progression, or treatment-response simulations.
+Psychiatric modules use neutral reference anatomy and conceptual scenarios.
+They do not localize a diagnosis to one region, induce symptoms, reproduce
+lived experience, or attempt memory recovery. Anxiety currently focuses on
+GAD; it does not cover every anxiety disorder as the same condition.
+Episode timelines have no calibrated time axis or required episode order.
+Huntington inheritance draws assume a parent with one expanded copy; each
+draw is independent. The symbolic DNA is not a test or a repeat-count chart.
+
+See MODULES-AND-SOURCES.txt and each lesson's Sources tab for references.
+Clinical review and review of psychiatric examples with relevant lived
+experience remain pending. Voice narration and rigged-character movement
+scenes are not included. No hosted WebGL validation has been completed yet.
+
+VALIDATION
+NeuroExplorer > Validate all nine lessons runs an opt-in runtime check and
+captures lesson views in Artifacts/NeuroExplorer/Modules.
+Its validation.txt records module routing, source URL format, quiz data,
+region-view visibility, mechanism rendering, and runtime errors.
+It does not replace learner, clinical, accessibility, or browser testing.
+
+BUILD
+Use NeuroExplorer > Create dedicated scene for a clean build scene.
+Then File > Build Profiles > Web. Web Build Support is installed.
+Assets, styles, theme, and shader are in Resources for offline inclusion.
+Test over HTTP on the intended host; check loading size, memory, controls,
+shader rendering, and performance on target devices.
+The runtime Launch bootstrap starts the explorer in a scene if no instance
+exists. Remove that bootstrap when introducing a multi-scene application.
+
