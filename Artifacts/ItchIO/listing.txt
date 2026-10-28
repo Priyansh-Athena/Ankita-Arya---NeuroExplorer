@@ -1,0 +1,31 @@
+SHORT DESCRIPTION (97 characters)
+Explore the brain in 3D through interactive lessons on neurological and mental health conditions.
+
+LONG DESCRIPTION
+Neuro Explorer brings brain science to life through interactive 3D anatomy, guided lessons, and visual explanations.
+
+Rotate a segmented human brain atlas, select structures, and explore how brain systems relate to movement, memory, and mental health. Move between anatomical views and teaching illustrations, then test your understanding with short quizzes.
+
+Explore nine lessons:
+• Parkinson’s disease
+• Alzheimer’s disease
+• Amyotrophic lateral sclerosis (ALS)
+• Huntington’s disease
+• Schizophrenia
+• Depression
+• Anxiety disorders
+• Bipolar disorder
+• Dissociative identity disorder
+
+Features:
+• Rotatable 3D brain anatomy with selectable structures
+• Guided lessons and conceptual mechanism illustrations
+• Everyday-life examples and care information
+• Quizzes and links to further reading
+• Day and night themes
+
+Explore at your own pace and build a clearer understanding of the brain.
+
+Educational prototype. Illustrations simplify complex processes. Content is for general learning, not diagnosis or treatment; clinical review is pending.
+
+Anatomy: HRA / Allen Human Reference Atlas, CC BY 4.0.

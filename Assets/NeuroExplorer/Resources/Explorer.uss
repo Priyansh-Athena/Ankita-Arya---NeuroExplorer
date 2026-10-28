@@ -6,8 +6,8 @@
 }
 .app.day {
  --page: rgb(232,238,245); --surface: rgb(255,255,255); --raised: rgb(242,246,250); --line: rgb(212,223,234);
- --text: rgb(29,47,65); --muted: rgb(75,98,120); --soft: rgb(93,117,138);
- --accent: rgb(13,117,109); --accent-bg: rgb(219,242,236); --accent-ink: rgb(255,255,255);
+ --text: rgb(24,39,55); --muted: rgb(46,64,83); --soft: rgb(60,79,98);
+ --accent: rgb(8,94,88); --accent-bg: rgb(219,242,236); --accent-ink: rgb(255,255,255);
 }
 Button { border-width: 0; -unity-text-align: middle-left; transition-duration: 0.14s; transition-property: background-color, color, border-color; }
 Button:focus { border-width: 1px; border-color: var(--accent); }
@@ -96,3 +96,15 @@ Button:focus { border-width: 1px; border-color: var(--accent); }
 .legend-item { flex-direction: row; align-items: center; margin-right: 12px; }
 .legend-dot { width: 7px; height: 7px; border-radius: 4px; margin-right: 6px; }
 .legend-label { font-size: 9px; color: var(--muted); }
+
+/* Keep supporting text readable on the bright canvas and pale control surfaces. */
+.day .eyebrow, .day .badge { font-size: 11px; letter-spacing: 0.8px; }
+.day .view-badge, .day .model-credit { font-size: 11px; letter-spacing: 0; }
+.day .selection-kicker { font-size: 10px; letter-spacing: 0.5px; }
+.day .selection-desc, .day .callout-copy, .day .step-copy { font-size: 13px; }
+.day .copy { font-size: 14px; }
+.day .orbit-controls .chip, .day .footer-controls .chip { font-size: 11px; }
+.day .footer-controls .model-credit { font-size: 10px; }
+.day .time, .day .toggle, .day .bottom-note, .day .legend-label { font-size: 11px; }
+.day .atlas-callout { font-size: 12px; }
+.day .callout-title { font-size: 11px; letter-spacing: 0.5px; }

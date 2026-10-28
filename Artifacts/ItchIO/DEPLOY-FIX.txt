@@ -1,0 +1,17 @@
+The replacement ZIP must be uploaded as a complete HTML game build.
+
+1. Edit the existing itch.io project and upload neuro-explorer-webgl-fixed.zip.
+2. Set the new file to "This file will be played in the browser" and replace the previous browser build.
+3. Save the project, then reload the game with Ctrl+F5 (or open it in a fresh private browser window).
+
+The ZIP has index.html at its root. Do not upload only the Build folder or combine files from the old and new builds.
+
+Source fixes:
+- Resources/ExplorerPanelSettings.asset includes Unity's serialized ICU data and UI shader references.
+- Runtime code loads the saved asset instead of creating PanelSettings at runtime.
+- A pre-build check verifies the saved panel's theme and ICU dependency.
+- link.xml preserves the primitive collider types used by procedural teaching models.
+- HraBrain.fbx has Read/Write enabled for runtime mesh collider creation and selection.
+
+Unity issue and workaround:
+https://issuetracker.unity.com/issues/24220/errors-are-logged-continuously-in-the-player-when-panelsettings-is-created-at-runtime

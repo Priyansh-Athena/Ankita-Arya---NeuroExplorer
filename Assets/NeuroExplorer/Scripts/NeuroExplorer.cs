@@ -363,10 +363,10 @@ namespace NeuroExplorer
 
         void BuildInterface()
         {
-            settings = ScriptableObject.CreateInstance<PanelSettings>();
-            settings.themeStyleSheet = Resources.Load<ThemeStyleSheet>("ExplorerTheme");
-            settings.scaleMode = PanelScaleMode.ScaleWithScreenSize; settings.referenceResolution = new Vector2Int(1600, 900);
-            settings.screenMatchMode = PanelScreenMatchMode.MatchWidthOrHeight; settings.match = .5f;
+            // A saved asset includes the ICU text data and UI shaders in player builds.
+            settings = Resources.Load<PanelSettings>("ExplorerPanelSettings");
+            if (settings == null)
+                throw new System.InvalidOperationException("Missing ExplorerPanelSettings asset. Run NeuroExplorer/Prepare player UI assets before building.");
             var document = gameObject.AddComponent<UIDocument>(); document.panelSettings = settings;
             root = document.rootVisualElement; root.AddToClassList("app");
             root.style.position = Position.Absolute;
@@ -523,7 +523,7 @@ namespace NeuroExplorer
             Button(lesson, question < 2 ? "Next question →" : "Review questions", "link", () => { question = (question + 1) % 3; ShowLesson(); });
         }
         void OnDestroy()
-        { if (synapse != null) synapse.Dispose(); if(illustrations!=null)illustrations.Dispose(); foreach (var material in materials) Destroy(material); if (settings != null) Destroy(settings); }
+        { if (synapse != null) synapse.Dispose(); if(illustrations!=null)illustrations.Dispose(); foreach (var material in materials) Destroy(material); }
     }
 }
 

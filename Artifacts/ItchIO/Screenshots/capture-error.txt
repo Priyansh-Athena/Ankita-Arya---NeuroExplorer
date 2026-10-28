@@ -1,0 +1,10 @@
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at NeuroExplorer.NeuroExplorer.SetAutoRotate (System.Boolean value) [0x00007] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Scripts\NeuroExplorer.cs:244 
+  at NeuroExplorer.NeuroExplorer.OpenModule (System.Int32 index) [0x0007e] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Scripts\NeuroExplorer.cs:320 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <816f70bc2a9c4332b0bd119906a8d40e>:0 
+  at NeuroExplorer.Editor.StoreScreenshots.Call (NeuroExplorer.NeuroExplorer app, System.String name, System.Object[] args) [0x00000] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Editor\StoreScreenshots.cs:25 
+  at NeuroExplorer.Editor.StoreScreenshots.Tick () [0x00188] in D:\Game Development\Unity Projects\Ankita Arya\Assets\NeuroExplorer\Editor\StoreScreenshots.cs:53 

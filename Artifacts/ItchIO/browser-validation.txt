@@ -1,0 +1,8 @@
+PASS: Local Chromium WebGL smoke test.
+Runtime errors: 0 after startup, synapse view switching, and atlas selection.
+Selected Angular gyrus - right by clicking the visible brain.
+Original ICU and NullReferenceException messages: absent.
+Primitive collider stripping errors: absent.
+Non-readable collision mesh errors: absent.
+Remaining warning: unsupported URP Edge Adaptive Spatial Upsampling shader; post-processing passes skipped.
+Scope: local player test; replacement has not been uploaded to itch.io.

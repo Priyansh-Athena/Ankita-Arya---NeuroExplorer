@@ -1,0 +1,4 @@
+Succeeded
+Errors: 0
+Duration: 00:01:14.3578062
+Panel and ICU assets: Assets/NeuroExplorer/Resources/ExplorerPanelSettings.asset
